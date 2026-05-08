@@ -1,0 +1,7 @@
+{
+  "name": "web3-defi-toolbox",
+  "private": true,
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build"
+  }
+}

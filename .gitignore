@@ -1,0 +1,50 @@
+# Devin-side artifacts (not part of deployable repo)
+test-plan.md
+test-report.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.local
+.env.*.local
+
+# Node
+node_modules/
+dist/
+build/
+.npm
+.pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vite / TS
+*.local
+.vite/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Backend deploy artifacts (built frontend bundled into FastAPI for tunnel deploy)
+backend/app/static/
+
+# Misc
+.cache/
+*.tsbuildinfo
+coverage/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
